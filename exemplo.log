@@ -1,0 +1,7 @@
+Dec 24 10:01:02 servidor sshd[1201]: Accepted password for ana from 192.168.0.10 port 51234 ssh2
+Dec 24 10:02:11 servidor sshd[1208]: Failed password for root from 203.0.113.8 port 40001 ssh2
+Dec 24 10:02:14 servidor sshd[1209]: Failed password for root from 203.0.113.8 port 40002 ssh2
+Dec 24 10:03:40 servidor sshd[1215]: Failed password for invalid user admin from 198.51.100.4 port 41000 ssh2
+Dec 24 10:04:02 servidor sshd[1220]: authentication failure; user=bruno from 203.0.113.8
+Dec 24 10:05:18 servidor sshd[1228]: Accepted password for bruno from 192.168.0.22 port 51300 ssh2
+Dec 24 10:06:44 servidor app: login failed for user carla from 198.51.100.4
